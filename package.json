@@ -1,0 +1,26 @@
+{
+  "name": "ariatrading",
+  "version": "1.0.0",
+  "description": "☆",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aixaria0/AriaTrading.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aixaria0/AriaTrading/issues"
+  },
+  "homepage": "https://github.com/aixaria0/AriaTrading#readme",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
